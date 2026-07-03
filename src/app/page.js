@@ -5,7 +5,11 @@ import Hero from '@/components/Hero';
 import WebstoreSection from '@/components/WebstoreSection';
 import GallerySection from '@/components/GallerySection';
 import MenuCategories from '@/components/MenuCategories';
+import DrinksHookahSection from '@/components/DrinksHookahSection';
 import TestimonialSection from '@/components/TestimonialSection';
+import PrivateDiningSection from '@/components/PrivateDiningSection';
+import CateringSection from '@/components/CateringSection';
+import LocationsSection from '@/components/LocationsSection';
 import FAQSection from '@/components/FAQSection';
 import Footer from '@/components/Footer';
 
@@ -18,9 +22,13 @@ export default function Home() {
       </header>
       <Hero />
       <MenuCategories />
+      <DrinksHookahSection />
       <GallerySection />
       <WebstoreSection />
       <TestimonialSection />
+      <PrivateDiningSection />
+      <CateringSection />
+      <LocationsSection />
       <FAQSection />
       <Footer />
     </main>
